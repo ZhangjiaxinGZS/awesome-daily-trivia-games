@@ -139,6 +139,7 @@ Games that flip the rare-answer formula upside down: instead of hunting for an o
 - **[Wordle (NYT Games)](https://www.nytimes.com/games/wordle/index.html)** — The classic 5-letter, 6-guess daily word puzzle.
 - **[Connections (NYT Games)](https://www.nytimes.com/games/connections)** — Group 16 words into 4 hidden categories while avoiding deliberate red-herring overlaps.
 - **[Contexto (`contexto.me`)](https://contexto.me/)** — Find the secret word by semantic similarity ranked by an AI language model; unlimited guesses with numerical distance feedback.
+- **[Daily Caffeine Higher or Lower (`prefecturestea.com`)](https://www.prefecturestea.com/daily-caffeine-quiz)** — Free 5-round daily trivia comparison game guessing which serving of matcha, Japanese tea, konbini bottle, or coffee has more caffeine (mg), backed by MAFF and USDA data; no login or kanji required.
 
 ---
 
