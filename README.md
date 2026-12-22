@@ -81,8 +81,11 @@ Games where naming a valid answer is only step one—you score higher by finding
   - **Gameplay:** Climb a volcano by clearing 7 questions that all share a single daily subject (2 seconds to read, 25 seconds to lock in an answer). The catch: **every accepted answer is spent for the rest of the climb**. If you spend a narrow answer on an early broad clue, you cannot reuse it on question 6 or 7.
   - **Where to start:** Read the [Kabloom strategy & rules guide on playmixy.com](https://playmixy.com/games/kabloom) and check the [Kabloom Unlimited ($5) review & free alternatives guide](https://playmixy.com/kabloom-unlimited) before opening the official daily climb at `kabloom.io`.
 
----
+- **[Minellion Games (`minelliongames.com`)](https://minelliongames.com/)**
+  - **Gameplay:** Reverse-rarity Minecraft trivia across **851 verified 1.21–26.4 entities** (blocks, mobs, items, biomes, enchantments, structures). Each **Daily Dig** deals **7 shared prompts** resetting at **00:00 UTC** (**25 seconds per prompt**): common picks dig 0–6 blocks near Grass (`Y+64`), while obscure `<1%` picks plunge 26–30 blocks toward Bedrock (`Y-64`). Includes a **100% free [Unlimited Mode](https://minelliongames.com/unlimited)** with zero cooldown, a [Minecraft Krillion mode](https://minelliongames.com/minecraft-krillion), and [Creeper Party](https://minelliongames.com/creeper-party) against 5 local bots — all free with no login.
+  - **Disclosure:** Independent fan-built browser project, not affiliated with Mojang AB, Microsoft, HydroMC, or `minellion.io`.
 
+---
 ## Free Unlimited Dles (No Login, Browser-Playable)
 
 If you finish your morning daily puzzles in five minutes and want **free, uncapped repeat rounds** without creating an account or buying an upgrade:
