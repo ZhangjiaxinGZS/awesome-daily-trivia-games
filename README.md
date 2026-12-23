@@ -40,6 +40,7 @@ Many popular daily trivia games limit you to a single round per day or place the
 | **[Noillirk (Noillirk.today)](https://playmixy.com/games/noillirk)** | Reverse Krillion: guess the crowd's #1 most popular answer to lift your hot-air balloon (up to 800 pts) | 8 prompts · 20s per answer | **Yes** (resets 00:00 UTC) | **Yes — Free Unlimited practice sets** | **[Play on playmixy.com](https://playmixy.com/games/noillirk)** |
 | **[Volcano Climb](https://playmixy.com/volcano-krillion)** | Climb seven ledges using a different answer for each prompt | 7 prompts · 25s per answer · hint at 12s remaining | **Yes** | **Yes** (choose a category or challenge a friend to the same set) | **[Play Volcano Climb](https://playmixy.com/volcano-krillion)** |
 | **[Kabloom](https://kabloom.io/)** | Climb a volcano in 7 themed questions; every accepted answer is spent and cannot be reused | 7 questions · 2s read + 25s answer | **Yes** (resets midnight New York time) | No (*Kabloom Unlimited* is a **$5 one-time unlock**) | [Rules Guide](https://playmixy.com/games/kabloom) · [kabloom.io](https://kabloom.io/) |
+| **[Otakillion](https://otakillion.io/)** | Rarer valid anime & manga answers score more (10–100 pts, 700 max) across series, characters, manga, studios and films | 7 shared prompts · 25s per answer | **Yes** (new daily puzzle at 00:00 UTC + archive) | **Yes** (free unlimited & archive, no login) | [otakillion.io](https://otakillion.io/) |
 | **[GeoGrid](https://www.geogridgame.com/)** | 3×3 country grid matching row & column facts; lower rarity score wins | 9 grid cells | **Yes** | Infinite guesses option on board | [geogridgame.com](https://www.geogridgame.com/) |
 | **[Worldle](https://worldle.teuteuf.fr/)** | Identify the mystery country or territory from its silhouette in 6 tries | 6 guesses with distance & direction | **Yes** | Archive requires paid account | [worldle.teuteuf.fr](https://worldle.teuteuf.fr/) |
 | **[Globle](https://globle-game.com/)** | Find the hidden country on a 3D globe using warmer/cooler color clues | Unlimited guesses per daily | **Yes** | **Yes** (under Settings → Practice) | [globle-game.com](https://globle-game.com/) |
@@ -80,6 +81,8 @@ Games where naming a valid answer is only step one—you score higher by finding
 - **[Kabloom (`kabloom.io`)](https://kabloom.io/) & [Kabloom Rules Guide on playmixy.com](https://playmixy.com/games/kabloom)**
   - **Gameplay:** Climb a volcano by clearing 7 questions that all share a single daily subject (2 seconds to read, 25 seconds to lock in an answer). The catch: **every accepted answer is spent for the rest of the climb**. If you spend a narrow answer on an early broad clue, you cannot reuse it on question 6 or 7.
   - **Where to start:** Read the [Kabloom strategy & rules guide on playmixy.com](https://playmixy.com/games/kabloom) and check the [Kabloom Unlimited ($5) review & free alternatives guide](https://playmixy.com/kabloom-unlimited) before opening the official daily climb at `kabloom.io`.
+- **[Otakillion (`otakillion.io`)](https://otakillion.io/)**
+  - **Gameplay:** A free daily anime & manga rarity quiz: 7 prompts a day (series, characters, manga, studios, films), 25 seconds each. Rarer valid answers score more (10–100 pts, 700 max). Free daily puzzle, unlimited practice, and archive with no login.
 
 ---
 
